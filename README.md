@@ -1,11 +1,21 @@
 ## Hi 👋
 
 - I'm shima-zu (Hidemasa Shimazu), a software engineer from Japan :japan:
+- These days I mostly write TypeScript, building software together with AI agents :robot:
 
 ## Skills
 
-[![My Skills](https://skillicons.dev/icons?i=ruby,rails,js,ts,go,kotlin,mysql,docker,aws)](https://skillicons.dev)
+**Day to day**
+
+[![TypeScript](https://skillicons.dev/icons?i=ts)](https://www.typescriptlang.org) [![Claude Code](./assets/claude.svg)](https://claude.com/claude-code)
+
+**Also worked with**
+
+[![JavaScript, Go, Kotlin, Ruby, Rails, MySQL, Docker, AWS](https://skillicons.dev/icons?i=js,go,kotlin,ruby,rails,mysql,docker,aws)](https://skillicons.dev)
 
 ## Stats
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shima-zu&theme=tokyonight)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <img alt="GitHub contributions in the last year, by week" src="./assets/stats-light.svg">
+</picture>
